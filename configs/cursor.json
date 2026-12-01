@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "cashflo-ai": {
+      "url": "https://cashfloai.gpsfinance.com.au/mcp"
+    }
+  }
+}
