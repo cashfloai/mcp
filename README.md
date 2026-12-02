@@ -19,6 +19,24 @@ Cashflo.AI, developed by GPS Finance Group, connects AI assistants to specialist
 
 This is a hosted remote MCP service; no local server installation is required. Client access depends on the host's custom MCP support and account entitlements. Public marketplace approval is separate from manual connectivity.
 
+### ChatGPT
+
+[Open custom connector registration](https://chatgpt.com/plugins?view=personal#settings/Connectors?create-connector=true&redirectAfter=%2Fplugins). Enter Cashflo.AI and the endpoint above, without authentication. Requires custom MCP access. Direct dialog navigation is community-documented; field prefill and public listing are not confirmed.
+
+### Claude
+
+[Open pre-filled connector registration](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Cashflo.AI&connectorUrl=https%3A%2F%2Fcashfloai.gpsfinance.com.au%2Fmcp). This route has been tested by the publisher.
+
+### Perplexity / portable Agent Plugins
+
+[Open Perplexity Plugins](https://www.perplexity.ai/plugins), select Add custom → Import plugin from GitHub, and paste:
+
+```text
+https://github.com/cashfloai/mcp
+```
+
+The repository root contains the portable Agent Plugins v1.0.0 manifest and remote MCP configuration. No skills, local executables, API keys or installation scripts are included. Review the imported connector before enabling it. Native Perplexity import and contextual invocation are pending acceptance testing; availability varies by account and surface.
+
 ### Claude Code
 
 ```bash
@@ -79,9 +97,19 @@ Where custom remote MCP connectors are supported, enter the endpoint in the host
 
 More examples: [examples/prompts.md](examples/prompts.md).
 
+## Australian finance use cases
+
+- Home purchase, refinancing, construction and retirement equity.
+- Business acquisitions, equipment purchases, working capital and commercial property.
+- Vehicle finance, novated leasing, personal loans and debt consolidation.
+- Compare borrowing structures, repayments, cash preservation and funding costs.
+- Connect an authorised finance enquiry with a qualified finance specialist.
+
 ## Independent discovery
 
 Browse the [Glama connector listing](https://glama.ai/mcp/connectors/au.com.gpsfinance/cashflo-ai) to inspect available tools, endpoint health and quality score. You can also use the [MCP Inspector](https://glama.ai/mcp/inspector) to explore the service. Do not submit real personal information in public testing environments.
+
+Additional public discovery: [MCPTRY](https://mcptry.com/servers/au.com.gpsfinance/cashflo-ai) · [Awesome MCP Servers](https://mcpservers.org/servers/gpsfinance-com-au-cashflo-ai).
 
 ## Enquiries and support
 

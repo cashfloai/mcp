@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cashflo-ai",
+  "version": "0.4.2",
+  "description": "Australian finance in your AI chat: find funding pathways, compare loans and repayments, and connect with a finance specialist to arrange home, business, car, personal and commercial finance.",
+  "author": {
+    "name": "GPS Finance Group",
+    "email": "kk@gpsfinance.com.au",
+    "url": "https://gpsfinance.com.au/"
+  },
+  "homepage": "https://gpsfinance.com.au/cashflo-ai/",
+  "repository": "https://github.com/cashfloai/mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "agent-plugins",
+    "australia",
+    "finance",
+    "loans",
+    "mortgage",
+    "refinance",
+    "business-loans",
+    "equipment-finance",
+    "commercial-property",
+    "car-loans",
+    "personal-loans",
+    "reverse-mortgage",
+    "debt-consolidation",
+    "novated-leasing",
+    "perplexity"
+  ]
+}
