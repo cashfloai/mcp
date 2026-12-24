@@ -6,7 +6,7 @@
 
 [![Cashflo.AI MCP connector](https://glama.ai/mcp/connectors/au.com.gpsfinance/cashflo-ai/badges/score.svg)](https://glama.ai/mcp/connectors/au.com.gpsfinance/cashflo-ai) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Cashflo.AI, developed by GPS Finance Group, connects AI assistants to specialist Australian finance intelligence, 21 financial models and an authorised finance enquiry workflow. Explore home loans, refinancing, construction, commercial property, business acquisition, equipment finance, working capital, car loans, personal loans, debt consolidation, novated leasing and reverse mortgages.
+Cashflo.AI, developed by GPS Finance Group, connects AI assistants to specialist Australian finance intelligence, financial models and an authorised finance enquiry workflow. Explore home loans, refinancing, construction, commercial property, business acquisition, equipment finance, working capital, car loans, personal loans, debt consolidation, novated leasing and reverse mortgages.
 
 [Product website](https://gpsfinance.com.au/cashflo-ai/) · [Developer documentation](https://gpsfinance.com.au/cashflo-ai/developers/) · [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=au.com.gpsfinance%2Fcashflo-ai)
 
@@ -21,7 +21,7 @@ This is a hosted remote MCP service; no local server installation is required. C
 
 ### ChatGPT
 
-[Open custom connector registration](https://chatgpt.com/plugins?view=personal#settings/Connectors?create-connector=true&redirectAfter=%2Fplugins). Enter Cashflo.AI and the endpoint above, without authentication. Requires custom MCP access. Direct dialog navigation is community-documented; field prefill and public listing are not confirmed.
+[Open custom connector registration](https://chatgpt.com/plugins?view=personal#settings/Connectors?create-connector=true&redirectAfter=%2Fplugins). Enter Cashflo.AI and the endpoint above, without authentication. Requires custom MCP access. The official ChatGPT listing is available at https://chatgpt.com/plugins/plugin_asdk_app_6b078f5220dc81918f00331da0f5cd7c. Custom connector availability depends on the account.
 
 ### Claude
 
@@ -35,7 +35,7 @@ This is a hosted remote MCP service; no local server installation is required. C
 https://github.com/cashfloai/mcp
 ```
 
-The repository root contains the portable Agent Plugins v1.0.0 manifest and remote MCP configuration. No skills, local executables, API keys or installation scripts are included. Review the imported connector before enabling it. Native Perplexity import and contextual invocation are pending acceptance testing; availability varies by account and surface.
+The repository root contains the portable Agent Plugins v1.0.0 manifest and remote MCP configuration. The portable manifest references only the hosted MCP connector; the optional npm adapter lives separately in `npm/` and is not invoked by the portable manifest. No API keys or install hooks are required. Review the imported connector before enabling it. Native Perplexity import and contextual invocation are pending acceptance testing; availability varies by account and surface.
 
 ### Claude Code
 
@@ -78,15 +78,25 @@ Merge [configs/vscode.json](configs/vscode.json) into `.vscode/mcp.json`.
 
 Where custom remote MCP connectors are supported, enter the endpoint in the host's connector settings. See the [developer documentation](https://gpsfinance.com.au/cashflo-ai/developers/) for the public interface. These instructions do not imply marketplace approval or verified native execution on every host.
 
-## Five tools
+## Financial capabilities
 
-| Tool | Purpose |
+The hosted Cashflo.AI 1.0.2 service exposes a specialist tool catalogue. Clients discover current operations using `tools/list`; no tool schemas are hard-coded in this repository.
+
+| Capability | Purpose |
 | --- | --- |
-| `explore_finance_solutions` | Explore relevant Australian funding pathways. |
-| `compare_financial_strategies` | Compare borrowing and funding structures. |
-| `calculate_financial_scenario` | Model financial scenarios. |
-| `prepare_finance_enquiry` | Prepare an enquiry for review. |
-| `submit_finance_enquiry` | Submit an explicitly approved enquiry to GPS Finance Group. |
+| Funding exploration | Explore relevant Australian funding pathways. |
+| Finance comparisons | Compare borrowing and funding structures. |
+| Financial modelling | Model financial scenarios. |
+| Enquiry preparation | Prepare an enquiry for review. |
+| Authorised enquiry submission | Submit an explicitly approved enquiry to GPS Finance Group. |
+
+## Optional npm connector
+
+The [MIT-licensed npm adapter](npm/) supports clients that need a local stdio bridge to the hosted MCP service. It pins `mcp-remote` and includes tested client-configuration commands. The native HTTP endpoint is preferred for direct installation and source attribution. The package is prepared for npm publication; registry availability must be verified before using an `npx` installation command.
+
+## Machine-readable discovery
+
+See [agent metadata](.well-known/agent.json) and [AI-readable documentation](llms.txt). These describe the hosted MCP service, not a separate A2A endpoint or local financial engine.
 
 ## Try these prompts
 
