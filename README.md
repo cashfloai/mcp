@@ -74,6 +74,10 @@ Merge [configs/vscode.json](configs/vscode.json) into `.vscode/mcp.json`.
 }
 ```
 
+### Gemini, Muse, Mistral, Grok Bot, Microsoft 365 Copilot and GitHub Copilot
+
+See the [platform-specific installation guide](docs/platform-installation.md) for supported custom connector routes, public review portals and verification steps. [Install directly in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522cashflo-ai%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fcashfloai.gpsfinance.com.au%252Fmcp%2522%257D) (review the configuration before confirming).
+
 ### Other assistants
 
 Where custom remote MCP connectors are supported, enter the endpoint in the host's connector settings. See the [developer documentation](https://gpsfinance.com.au/cashflo-ai/developers/) for the public interface. These instructions do not imply marketplace approval or verified native execution on every host.
@@ -92,7 +96,7 @@ The hosted Cashflo.AI 1.0.2 service exposes a specialist tool catalogue. Clients
 
 ## Optional npm connector
 
-The [MIT-licensed npm adapter](npm/) supports clients that need a local stdio bridge to the hosted MCP service. It pins `mcp-remote` and includes tested client-configuration commands. The native HTTP endpoint is preferred for direct installation and source attribution. The package is prepared for npm publication; registry availability must be verified before using an `npx` installation command.
+The [MIT-licensed npm adapter](npm/) supports clients that need a local stdio bridge to the hosted MCP service. It pins `mcp-remote` and includes tested client-configuration commands. The native HTTP endpoint is preferred for direct installation and source attribution. The [public package `cashflo-ai-mcp@1.0.2`](https://www.npmjs.com/package/cashflo-ai-mcp) has been published and verified from a clean unauthenticated installation, including MCP initialization and tool discovery. Use `npx -y cashflo-ai-mcp@1.0.2` with Node.js 22+ where stdio is required.
 
 ## Machine-readable discovery
 
