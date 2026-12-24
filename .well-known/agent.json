@@ -1,0 +1,38 @@
+{
+  "name": "Cashflo.AI",
+  "version": "1.0.2",
+  "description": "Australian finance intelligence and modelling for home loans, refinancing, business acquisition and working capital, commercial property, equipment, vehicle and personal loans, novated leasing and authorised finance enquiries.",
+  "protocol": "mcp",
+  "transport": "streamable-http",
+  "url": "https://cashfloai.gpsfinance.com.au/mcp",
+  "registry_name": "au.com.gpsfinance/cashflo-ai",
+  "capabilities": {
+    "tools": true
+  },
+  "publisher": {
+    "name": "GPS Finance Group",
+    "url": "https://gpsfinance.com.au/"
+  },
+  "homepage": "https://gpsfinance.com.au/cashflo-ai/",
+  "documentation": "https://gpsfinance.com.au/cashflo-ai/developers/",
+  "repository": "https://github.com/cashfloai/mcp",
+  "authentication": "none",
+  "service_region": "AU",
+  "privacy": "https://gpsfinance.com.au/cashflo-ai/privacy/",
+  "terms": "https://gpsfinance.com.au/cashflo-ai/terms/",
+  "support": "https://gpsfinance.com.au/cashflo-ai/support/",
+  "license_scope": "MIT applies only to the public integration and its documentation, not the hosted service or proprietary data.",
+  "keywords": [
+    "Australia",
+    "finance",
+    "mortgage",
+    "refinancing",
+    "business acquisition",
+    "equipment finance",
+    "commercial property",
+    "personal loans",
+    "car loans",
+    "novated leasing",
+    "working capital"
+  ]
+}

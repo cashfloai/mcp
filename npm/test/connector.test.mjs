@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { createRequire } from 'node:module';
+import { existsSync } from 'node:fs';
+import { resolve, dirname } from 'node:path';
+const run = (...args) => spawnSync(process.execPath, ['bin/connector.mjs', ...args], { encoding: 'utf8' });
+const endpoint = 'https://cashfloai.gpsfinance.com.au/mcp';
+test('endpoint', () => assert.equal(run('--endpoint').stdout.trim(), endpoint));
+test('native VS Code configuration', () => assert.deepEqual(JSON.parse(run('--config','vscode').stdout), {servers:{'cashflo-ai':{type:'http',url:endpoint}}}));
+test('native Cursor configuration', () => assert.deepEqual(JSON.parse(run('--config','cursor').stdout), {mcpServers:{'cashflo-ai':{url:endpoint}}}));
+test('stdio configuration pins package', () => assert.deepEqual(JSON.parse(run('--config','stdio').stdout).mcpServers['cashflo-ai'].args,['-y','cashflo-ai-mcp@1.0.2']));
+test('arbitrary endpoint rejected', () => assert.equal(run('https://example.org').status,2));
+test('help works', () => assert.equal(run('--help').status,0));
+test('pinned bridge entry point resolves', () => {
+  const require = createRequire(import.meta.url);
+  const manifest = require.resolve('mcp-remote/package.json');
+  assert.ok(existsSync(resolve(dirname(manifest),'dist/proxy.js')));
+  assert.equal(require(manifest).version,'0.19.1');
+});

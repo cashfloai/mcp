@@ -1,0 +1,18 @@
+{
+  "name": "cashflo-ai-mcp",
+  "version": "1.0.2",
+  "description": "Official Cashflo.AI MCP connector for Australian mortgages, business finance, equipment, vehicle and personal lending.",
+  "type": "module",
+  "license": "MIT",
+  "author": "GPS Finance Group",
+  "homepage": "https://gpsfinance.com.au/cashflo-ai/",
+  "repository": {"type":"git","url":"git+https://github.com/cashfloai/mcp.git","directory":"npm"},
+  "bugs": {"url":"https://github.com/cashfloai/mcp/issues"},
+  "keywords": ["mcp", "model-context-protocol", "cashflo-ai", "australia", "finance", "mortgage", "business-finance", "equipment-finance", "loans", "refinancing", "novated-lease"],
+  "bin": {"cashflo-ai-mcp":"bin/connector.mjs"},
+  "engines": {"node": ">=22"},
+  "files": ["bin/connector.mjs", "README.md", "LICENSE"],
+  "scripts": {"test":"node --test", "prepack":"npm test"},
+  "publishConfig": {"access":"public"},
+  "dependencies": {"mcp-remote":"0.19.1"}
+}
