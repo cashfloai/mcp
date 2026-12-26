@@ -7,9 +7,9 @@ Native Streamable HTTP is recommended when your assistant supports it: add the U
 
 After npm publication:
 ```json
-{"mcpServers":{"cashflo-ai":{"command":"npx","args":["-y","cashflo-ai-mcp@1.0.2"]}}}
+{"mcpServers":{"cashflo-ai":{"command":"npx","args":["-y","cashflo-ai-mcp@1.1.0"]}}}
 ```
-Generate native configuration with `npx cashflo-ai-mcp@1.0.2 --config vscode` (or `cursor` / `stdio`). Review and merge into existing settings; the CLI does not overwrite configuration files. Node.js 22+ required. No API key required for connection. Host-specific account entitlements may apply.
+Generate native configuration with `npx cashflo-ai-mcp@1.1.0 --config vscode` (or `cursor` / `stdio`). Review and merge into existing settings; the CLI does not overwrite configuration files. Node.js 22+ required. No API key required for connection. Host-specific account entitlements may apply.
 
 The adapter forwards MCP traffic to the hosted Cashflo.AI service through the third-party bridge and does not add a telemetry feature. Native HTTP is preferred for platform attribution; stdio wrappers may obscure the original host. Tool availability is discovered at runtime. No credit enquiry or application is submitted by installing the connector. Finance enquiries require explicit authorisation and lender approval is separate.
 

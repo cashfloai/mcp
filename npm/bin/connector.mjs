@@ -9,7 +9,7 @@ const args = process.argv.slice(2);
 const config = (kind) => {
   if (kind === 'vscode') return { servers: { [name]: { type: 'http', url: endpoint } } };
   if (kind === 'cursor') return { mcpServers: { [name]: { url: endpoint } } };
-  if (kind === 'stdio') return { mcpServers: { [name]: { command: 'npx', args: ['-y', 'cashflo-ai-mcp@1.0.2'] } } };
+  if (kind === 'stdio') return { mcpServers: { [name]: { command: 'npx', args: ['-y', 'cashflo-ai-mcp@1.1.0'] } } };
   throw new Error('Choose vscode, cursor, or stdio.');
 };
 if (args[0] === '--help' && args.length === 1) {
