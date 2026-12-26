@@ -84,7 +84,7 @@ Where custom remote MCP connectors are supported, enter the endpoint in the host
 
 ## Financial capabilities
 
-The hosted Cashflo.AI 1.0.2 service exposes a specialist tool catalogue. Clients discover current operations using `tools/list`; no tool schemas are hard-coded in this repository.
+The hosted Cashflo.AI 1.1.0 service exposes a specialist tool catalogue. Clients discover current operations using `tools/list`; no tool schemas are hard-coded in this repository.
 
 | Capability | Purpose |
 | --- | --- |
@@ -96,7 +96,7 @@ The hosted Cashflo.AI 1.0.2 service exposes a specialist tool catalogue. Clients
 
 ## Optional npm connector
 
-The [MIT-licensed npm adapter](npm/) supports clients that need a local stdio bridge to the hosted MCP service. It pins `mcp-remote` and includes tested client-configuration commands. The native HTTP endpoint is preferred for direct installation and source attribution. The [public package `cashflo-ai-mcp@1.0.2`](https://www.npmjs.com/package/cashflo-ai-mcp) has been published and verified from a clean unauthenticated installation, including MCP initialization and tool discovery. Use `npx -y cashflo-ai-mcp@1.0.2` with Node.js 22+ where stdio is required.
+The [MIT-licensed npm adapter](npm/) supports clients that need a local stdio bridge to the hosted MCP service. It pins `mcp-remote` and includes tested client-configuration commands. The native HTTP endpoint is preferred for direct installation and source attribution. The [public npm package `cashflo-ai-mcp`](https://www.npmjs.com/package/cashflo-ai-mcp) is published separately from the hosted MCP release. Use `npx -y cashflo-ai-mcp@latest` with Node.js 22+ where stdio is required, or check `npm view cashflo-ai-mcp version` before pinning a specific published version.
 
 ## Machine-readable discovery
 

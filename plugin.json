@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "cashflo-ai",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Australian finance in your AI chat: find funding pathways, compare loans and repayments, and connect with a finance specialist to arrange home, business, car, personal and commercial finance.",
   "author": {
     "name": "GPS Finance Group",

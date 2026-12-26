@@ -1,6 +1,6 @@
 {
   "name": "cashflo-ai-mcp",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Official Cashflo.AI MCP connector for Australian mortgages, business finance, equipment, vehicle and personal lending.",
   "type": "module",
   "license": "MIT",

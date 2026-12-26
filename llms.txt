@@ -3,7 +3,7 @@
 > GPS Finance Group's hosted finance intelligence, financial modelling and authorised finance enquiry workflow for Australian borrowers.
 
 - Registry: `au.com.gpsfinance/cashflo-ai`
-- Version: 1.0.2
+- Version: 1.1.0
 - MCP endpoint: https://cashfloai.gpsfinance.com.au/mcp (Streamable HTTP; no API key required)
 - Discover current operations using MCP initialize and tools/list.
 - Coverage: home lending and refinancing, construction, commercial property, business acquisition, equipment, asset finance, working capital, vehicle finance, personal loans, novated leasing and retirement equity.

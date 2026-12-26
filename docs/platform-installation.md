@@ -25,7 +25,7 @@ Install the remote server from [VS Code configuration](../configs/vscode.json), 
 The Microsoft 365 Copilot plugin route differs from GitHub Copilot. A deployable Microsoft 365 app package requires the appropriate manifest and a tenant/host that supports MCP; see [Microsoft's remote MCP plugin configuration](https://learn.microsoft.com/en-us/plugins/configure-plugin-mcp-servers) and [declarative agent integration](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/build-mcp-plugins). A public app-store listing requires review; do not claim Cashflo.AI is publicly listed.
 
 ## Stdio clients
-The [verified npm package](https://www.npmjs.com/package/cashflo-ai-mcp) is a lightweight MIT-licensed adapter. Use Node.js 22+ and the command `npx -y cashflo-ai-mcp@1.0.2`. Native HTTP is preferred for attribution. The published adapter was installed without credentials and successfully completed MCP initialization and tool discovery against production; initial stdio discovery can take time.
+The [npm package](https://www.npmjs.com/package/cashflo-ai-mcp) is a lightweight MIT-licensed adapter. Use Node.js 22+ and the command `npx -y cashflo-ai-mcp@latest`. Check `npm view cashflo-ai-mcp version` before pinning a specific published release; npm publication is separate from the hosted service release. Native HTTP is preferred for attribution, and initial stdio discovery can take time.
 
 ## Verify a connection
 1. Enable the connector in the intended host and verify tools are discovered.

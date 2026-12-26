@@ -1,6 +1,6 @@
 {
   "name": "Cashflo.AI",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "Australian finance intelligence and modelling for home loans, refinancing, business acquisition and working capital, commercial property, equipment, vehicle and personal loans, novated leasing and authorised finance enquiries.",
   "protocol": "mcp",
   "transport": "streamable-http",
